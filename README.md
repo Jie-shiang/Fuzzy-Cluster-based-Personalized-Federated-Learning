@@ -1,8 +1,14 @@
 # Fuzzy Cluster-Based Personalized Federated Learning (FCPFL)
 
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20ASRU%202025-green)](https://ieeexplore.ieee.org/document/11434727)
+[![DOI](https://img.shields.io/badge/DOI-10.1109%2FASRU65441.2025.11434727-blue)](https://doi.org/10.1109/ASRU65441.2025.11434727)
+[![PDF](https://img.shields.io/badge/PDF-Author%20Version-red)](https://biic.ee.nthu.edu.tw/archive/doc/research/176172907654894.pdf)
+
+*Jie-Shiang Yang, Jing-Tong Tzeng, Chi-Chun Lee — National Tsing Hua University — IEEE ASRU 2025*
+
 ![FCPFL Architecture](./FCPFL_architecture.png)
 
-This repository contains the implementation of "Personalized Federated Learning with Fuzzy Clustering for Dysarthric Speech Recognition" - a novel approach that uses Fuzzy C-means clustering in federated learning to handle pathological speech recognition.
+This repository contains the implementation of ["Personalized Federated Learning with Fuzzy Clustering for Dysarthric Speech Recognition"](https://doi.org/10.1109/ASRU65441.2025.11434727) (IEEE ASRU 2025, DOI: [10.1109/ASRU65441.2025.11434727](https://doi.org/10.1109/ASRU65441.2025.11434727)) - a novel approach that uses Fuzzy C-means clustering in federated learning to handle pathological speech recognition.
 
 ## Important: Dataset Configuration Required
 
@@ -183,3 +189,17 @@ models/
 2. **Clinical Validation**: Validate results with clinical experts for medical applications
 3. **Computational Resources**: Fuzzy clustering may require more computation than hard clustering
 4. **Dataset Size**: Ensure sufficient samples per cluster for effective training
+
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{yang2025fcpfl,
+  title     = {Personalized Federated Learning with Fuzzy Clustering for Dysarthric Speech Recognition},
+  author    = {Yang, Jie-Shiang and Tzeng, Jing-Tong and Lee, Chi-Chun},
+  booktitle = {2025 IEEE Automatic Speech Recognition and Understanding Workshop (ASRU)},
+  year      = {2025},
+  doi       = {10.1109/ASRU65441.2025.11434727}
+}
+```
